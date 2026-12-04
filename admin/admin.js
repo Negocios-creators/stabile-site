@@ -15,7 +15,18 @@ if (!CFG.url || !CFG.anon || !window.supabase) {
   document.body.innerHTML = '<p style="padding:40px;font-family:Inter,sans-serif">O painel ainda não foi ligado ao banco. Preencha <code>assets/js/config.js</code> com a URL e a chave anon do Supabase.</p>';
   throw new Error('sem config');
 }
+// veio pelo link do convite (primeiro acesso)? guarda antes do Supabase limpar o endereço
+const CONVITE = /type=invite/.test(location.hash);
 const sb = window.supabase.createClient(CFG.url, CFG.anon);
+async function criaSenha() {
+  let nova = '';
+  while (!nova || nova.length < 8) {
+    nova = prompt('Bem-vindo ao painel da Stabile! Crie a sua senha de acesso (mínimo 8 caracteres):') || '';
+    if (!nova) return;
+  }
+  const { error } = await sb.auth.updateUser({ password: nova });
+  alert(error ? 'Não deu para salvar a senha: ' + error.message : 'Senha criada. Nos próximos acessos, entre com o e-mail e essa senha.');
+}
 
 /* ---------------- login ---------------- */
 async function entrou(sessao) {
@@ -50,7 +61,10 @@ sb.auth.onAuthStateChange(async (ev, sessao) => {
     if (nova && nova.length >= 8) { await sb.auth.updateUser({ password: nova }); alert('Senha alterada.'); }
   }
 });
-sb.auth.getSession().then(({ data }) => entrou(data.session));
+sb.auth.getSession().then(async ({ data }) => {
+  await entrou(data.session);
+  if (CONVITE && data.session) await criaSenha();
+});
 
 /* ---------------- abas ---------------- */
 function abre(aba) {
