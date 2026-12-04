@@ -1,0 +1,172 @@
+{
+ "capa": "capa-bpc.jpg",
+ "capa_pos": "70% 50%",
+ "capa_alt": "Mãos segurando notas de dinheiro",
+ "q_h1": "Busque o seu direito ao <em>BPC/LOAS</em>",
+ "q_sub": "Fique tranquilo, estamos aqui para te ajudar. Responda 3 perguntas rápidas.",
+ "assunto": "BPC/LOAS",
+ "title": "BPC/LOAS: busque o seu direito · Stabile Advogados",
+ "desc": "Não consegue trabalhar por saúde, tem 65 anos ou mais ou alguém com deficiência na família? Veja se o BPC/LOAS é para você. Atendimento pelo WhatsApp.",
+ "selo": "Atendimento pelo WhatsApp em todo o Brasil",
+ "h1": "Um salário mínimo por mês para quem <em>mais precisa</em>",
+ "sub": "Se você não consegue trabalhar por motivo de saúde, tem 65 anos ou mais ou tem alguém com deficiência na família, o BPC/LOAS pode garantir <strong>um salário mínimo por mês</strong>, mesmo sem nunca ter contribuído com o INSS.",
+ "botao": "Desejo falar com um especialista",
+ "atencao_h2": "Você não consegue trabalhar por <em>motivos de saúde?</em>",
+ "atencao_p": "O Benefício de Prestação Continuada (BPC), também conhecido como LOAS, é um direito de quem não tem condições de se sustentar. Se você ou alguém da sua família enfrenta um problema de saúde que impede de trabalhar, entenda como esse benefício pode trazer mais segurança e dignidade.",
+ "cards_tag": "Quem pode receber",
+ "cards_h2": "O BPC/LOAS é <em>para quem?</em>",
+ "cards_lead": "É um benefício do INSS que paga um salário mínimo por mês, sem exigir contribuições anteriores.",
+ "fatos_tag": "O que o benefício traz",
+ "fatos_h2": "Segurança para o <em>dia a dia</em>",
+ "check_tag": "Quando buscar o BPC/LOAS",
+ "check_h2": "Confira se o seu caso <em>se encaixa</em>",
+ "check_lead": "Estes são os pontos que o INSS costuma olhar. Se tiver dúvida em algum, a equipe ajuda.",
+ "foto": "escritorio-sala-reuniao.jpg",
+ "negado_h2": "O INSS já <em>negou</em> o seu pedido?",
+ "negado_p": "Um “indeferido” não encerra o assunto. Muitas vezes o pedido é negado por detalhes que dá para corrigir, com recurso ou na Justiça.",
+ "fecho_h2": "Defenda os <em>seus direitos</em>",
+ "fecho_p": "Se você se encaixa em alguma dessas situações, fale com a nossa equipe. Os advogados acompanham você em todas as etapas do processo.",
+ "hero_checks": [
+  "Fique tranquilo: a gente explica tudo, passo a passo",
+  "Não precisa ter pago o INSS",
+  "Para idosos, pessoas com deficiência e quem não pode trabalhar"
+ ],
+ "motivos": [
+  "CadÚnico desatualizado",
+  "Renda da família calculada de forma errada",
+  "Laudo médico incompleto",
+  "Perícia que não considerou o caso todo"
+ ],
+ "marquee": [],
+ "quiz": [
+  {
+   "chave": "Para quem",
+   "titulo": "Para quem é o benefício?",
+   "dica": "Toque na opção. Não precisa digitar nada.",
+   "opcoes": [
+    {
+     "emoji": "🙋",
+     "texto": "Para mim"
+    },
+    {
+     "emoji": "👨‍👩‍👧",
+     "texto": "Para alguém da família"
+    }
+   ]
+  },
+  {
+   "chave": "Situação",
+   "titulo": "Qual destas situações parece mais com a sua?",
+   "dica": "Escolha a mais próxima.",
+   "opcoes": [
+    {
+     "emoji": "👵",
+     "texto": "Tem 65 anos ou mais"
+    },
+    {
+     "emoji": "🩺",
+     "texto": "Não consegue trabalhar por problema de saúde"
+    },
+    {
+     "emoji": "♿",
+     "texto": "Pessoa com deficiência (criança ou adulto)"
+    }
+   ]
+  },
+  {
+   "chave": "CadÚnico",
+   "titulo": "A família está inscrita no CadÚnico?",
+   "dica": "É o cadastro do CRAS, usado no Bolsa Família.",
+   "opcoes": [
+    {
+     "emoji": "✅",
+     "texto": "Sim"
+    },
+    {
+     "emoji": "❌",
+     "texto": "Não"
+    },
+    {
+     "emoji": "🤔",
+     "texto": "Não sei"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "icone": "idoso",
+   "titulo": "Idosos",
+   "texto": "Pessoas com 65 anos ou mais que não possuem renda suficiente para o próprio sustento."
+  },
+  {
+   "icone": "saude",
+   "titulo": "Incapacidade para o trabalho",
+   "texto": "Quem tem problemas de saúde que impedem de trabalhar e, por isso, de manter o próprio sustento."
+  },
+  {
+   "icone": "pcd",
+   "titulo": "Pessoas com deficiência",
+   "texto": "Impedimentos físicos, mentais, intelectuais ou sensoriais que dificultam a participação na sociedade. Vale para crianças e adultos."
+  }
+ ],
+ "fatos": [
+  {
+   "destaque": "1 salário",
+   "texto": "mínimo por mês, para ajudar no sustento básico"
+  },
+  {
+   "destaque": "Sem",
+   "texto": "necessidade de ter contribuído com o INSS antes"
+  },
+  {
+   "destaque": "Inclusão",
+   "texto": "social para quem vive uma situação difícil"
+  }
+ ],
+ "check": [
+  {
+   "titulo": "Idade ou condição de saúde",
+   "texto": "65 anos ou mais, ou deficiência / doença de longo prazo."
+  },
+  {
+   "titulo": "Renda da família baixa",
+   "texto": "A regra geral é de até 1/4 do salário mínimo por pessoa da casa."
+  },
+  {
+   "titulo": "Cadastro no CadÚnico",
+   "texto": "Feito no CRAS e com os dados atualizados."
+  },
+  {
+   "titulo": "Laudos e exames",
+   "texto": "Quando o pedido é por saúde ou deficiência."
+  }
+ ],
+ "faq": [
+  {
+   "pergunta": "Preciso ter pago o INSS para receber o BPC/LOAS?",
+   "resposta": "Não. O BPC é um benefício assistencial: não exige contribuição. O que conta é a idade (65 anos ou mais) ou a deficiência / incapacidade, e a renda baixa da família."
+  },
+  {
+   "pergunta": "Quanto é o valor do benefício?",
+   "resposta": "O BPC paga um salário mínimo por mês."
+  },
+  {
+   "pergunta": "Preciso ir até o escritório?",
+   "resposta": "Não. O atendimento pode ser feito todo pelo WhatsApp, de qualquer cidade do Brasil. Quem preferir pode ser atendido no escritório, em Goiânia."
+  },
+  {
+   "pergunta": "O INSS já negou o meu pedido. Ainda dá?",
+   "resposta": "Dá para analisar. Dependendo do motivo da negativa, cabe recurso administrativo ou ação judicial. Como existem prazos, o ideal é buscar ajuda logo."
+  },
+  {
+   "pergunta": "Quais documentos eu preciso separar?",
+   "resposta": "Documento com foto, CPF, comprovante de residência, o número do CadÚnico e, se for por saúde ou deficiência, laudos e exames médicos. Se faltar algo, a equipe orienta."
+  },
+  {
+   "pergunta": "Quanto custa?",
+   "resposta": "Os honorários são combinados por escrito com você antes de começar, depois de entender o seu caso."
+  }
+ ],
+ "marcadorWA": "(LC)"
+}

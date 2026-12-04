@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Painel · Stabile Advogados</title>
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css?v=1127a">
+<script src="../assets/js/config.js?v=1127a"></script>
+</head>
+<body>
+
+<!-- ENTRAR -->
+<section id="tela-login" class="login" hidden>
+  <form id="form-login" class="login-box">
+    <img src="../assets/img/logo-dourado.svg" alt="Stabile Advogados" width="170" height="64">
+    <h1>Painel do site</h1>
+    <p class="sub">Entre com o e-mail da Stabile.</p>
+    <label for="l-email">E-mail</label>
+    <input id="l-email" type="email" autocomplete="username" required>
+    <label for="l-senha">Senha</label>
+    <input id="l-senha" type="password" autocomplete="current-password" required>
+    <button class="btn" type="submit">Entrar</button>
+    <button class="link" type="button" id="esqueci">Esqueci a senha</button>
+    <p class="msg" id="login-msg" role="status"></p>
+  </form>
+</section>
+
+<!-- PAINEL -->
+<div id="app" hidden>
+  <header class="topo">
+    <img src="../assets/img/logo-dourado.svg" alt="Stabile Advogados" width="122" height="46">
+    <nav class="abas" role="tablist">
+      <button role="tab" data-aba="leads" aria-selected="true">Leads</button>
+      <button role="tab" data-aba="lps" aria-selected="false">Landing pages</button>
+      <button role="tab" data-aba="blog" aria-selected="false">Blog</button>
+    </nav>
+    <div class="quem"><span id="quem-email"></span><button class="link" id="sair">Sair</button></div>
+  </header>
+
+  <main>
+    <!-- LEADS -->
+    <section id="aba-leads" class="aba">
+      <div class="cab">
+        <div><h2>Leads</h2><p class="sub">Todos os contatos que chegaram pelo site e pelas landing pages. Cada um segue sozinho para o Moskit.</p></div>
+        <div class="acoes"><button class="btn sec" id="leads-csv">Baixar planilha (CSV)</button></div>
+      </div>
+      <div class="kpis" id="kpis"></div>
+      <div class="filtros">
+        <label>Página <select id="f-lp"><option value="">Todas</option></select></label>
+        <label>De <input type="date" id="f-de"></label>
+        <label>Até <input type="date" id="f-ate"></label>
+        <label class="busca">Buscar <input type="search" id="f-busca" placeholder="Nome ou telefone"></label>
+      </div>
+      <div class="tabela-wrap"><table class="tabela" id="tabela-leads">
+        <thead><tr><th>Data</th><th>Nome</th><th>WhatsApp</th><th>Página</th><th>Respostas</th><th>Origem (UTM)</th><th>Moskit</th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+      <p class="vazio" id="leads-vazio" hidden>Nenhum lead neste filtro.</p>
+    </section>
+
+    <!-- LANDING PAGES -->
+    <section id="aba-lps" class="aba" hidden>
+      <div class="cab">
+        <div><h2>Landing pages</h2><p class="sub">Crie a partir de um modelo, troque textos e imagens e publique. O visual segue o padrão da Stabile.</p></div>
+        <div class="acoes"><button class="btn" id="lp-nova">+ Nova landing page</button></div>
+      </div>
+      <div class="cards-lp" id="lista-lps"></div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="aba-blog" class="aba" hidden>
+      <div class="cab">
+        <div><h2>Blog</h2><p class="sub">Artigos do site. O layout das páginas não muda: aqui você só escreve e escolhe a imagem.</p></div>
+        <div class="acoes"><button class="btn" id="post-novo">+ Novo artigo</button></div>
+      </div>
+      <div class="lista-posts" id="lista-posts"></div>
+    </section>
+  </main>
+</div>
+
+<!-- EDITOR DE ARTIGO -->
+<dialog id="dlg-post" class="dlg">
+  <form method="dialog" id="form-post" class="dlg-corpo">
+    <header class="dlg-topo"><h3 id="post-titulo-dlg">Artigo</h3><button class="link" value="cancel" formnovalidate>Fechar</button></header>
+    <div class="grade2">
+      <div>
+        <label for="p-titulo">Título</label><input id="p-titulo" required>
+        <label for="p-slug">Endereço (fica em /blog/…)</label><input id="p-slug" required pattern="[a-z0-9]+(-[a-z0-9]+)*">
+        <label for="p-categoria">Categoria</label><input id="p-categoria" value="Benefícios do INSS">
+        <label for="p-resumo">Resumo (aparece no card)</label><textarea id="p-resumo" rows="3"></textarea>
+      </div>
+      <div>
+        <label>Imagem de capa</label>
+        <div class="capa-prev" id="p-capa-prev"><span>Sem imagem</span></div>
+        <input type="file" id="p-capa-arq" accept="image/*">
+        <label class="check"><input type="checkbox" id="p-publicado"> Publicado no site</label>
+      </div>
+    </div>
+    <label>Texto do artigo</label>
+    <div class="barra-ed" id="barra-ed">
+      <button type="button" data-cmd="formatBlock" data-val="H2">Subtítulo</button>
+      <button type="button" data-cmd="formatBlock" data-val="P">Parágrafo</button>
+      <button type="button" data-cmd="bold"><b>N</b></button>
+      <button type="button" data-cmd="italic"><i>I</i></button>
+      <button type="button" data-cmd="insertUnorderedList">• Lista</button>
+      <button type="button" data-cmd="createLink">Link</button>
+      <button type="button" id="ed-img">Imagem no texto</button>
+      <input type="file" id="ed-img-arq" accept="image/*" hidden>
+    </div>
+    <div class="editor" id="p-conteudo" contenteditable="true"></div>
+    <footer class="dlg-pe">
+      <button type="button" class="btn perigo" id="post-apagar">Apagar artigo</button>
+      <span class="msg" id="post-msg" role="status"></span>
+      <button type="button" class="btn" id="post-salvar">Salvar</button>
+    </footer>
+  </form>
+</dialog>
+
+<!-- EDITOR DE LP -->
+<dialog id="dlg-lp" class="dlg larga">
+  <form method="dialog" class="dlg-corpo lp-ed">
+    <header class="dlg-topo"><h3 id="lp-titulo-dlg">Landing page</h3><button class="link" value="cancel" formnovalidate>Fechar</button></header>
+    <div class="lp-ed-grade">
+      <div class="lp-campos" id="lp-campos"></div>
+      <div class="lp-previa"><div class="previa-barra"><span>Prévia</span><button type="button" class="link" id="lp-previa-atualiza">Atualizar prévia</button></div>
+        <iframe id="lp-iframe" title="Prévia da landing page"></iframe></div>
+    </div>
+    <footer class="dlg-pe">
+      <button type="button" class="btn perigo" id="lp-apagar">Apagar</button>
+      <span class="msg" id="lp-msg" role="status"></span>
+      <button type="button" class="btn" id="lp-salvar">Salvar</button>
+    </footer>
+  </form>
+</dialog>
+
+<!-- NOVA LP -->
+<dialog id="dlg-lp-nova" class="dlg">
+  <form method="dialog" class="dlg-corpo" id="form-lp-nova">
+    <header class="dlg-topo"><h3>Nova landing page</h3><button class="link" value="cancel" formnovalidate>Fechar</button></header>
+    <label for="n-nome">Nome interno</label><input id="n-nome" required placeholder="Ex.: BPC/LOAS · Autismo (TEA)">
+    <label for="n-slug">Endereço (fica em /lp/?p=…)</label><input id="n-slug" required pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="bpc-loas-autismo">
+    <label for="n-base">Começar a partir de</label><select id="n-base"></select>
+    <footer class="dlg-pe"><span class="msg" id="nova-msg" role="status"></span><button type="button" class="btn" id="lp-criar">Criar e editar</button></footer>
+  </form>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="admin.js?v=1127a"></script>
+</body>
+</html>

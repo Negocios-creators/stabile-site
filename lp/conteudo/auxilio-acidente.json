@@ -1,0 +1,192 @@
+{
+ "capa": "capa-auxilio.jpg",
+ "capa_pos": "38% 30%",
+ "capa_alt": "Homem de muleta, sentado no sofá, usando o celular",
+ "q_h1": "Auxílio-Acidente: <em>seu direito</em> ao amparo pós-acidente",
+ "q_sub": "Preencha abaixo: queremos entender melhor a sua situação.",
+ "assunto": "Auxílio-Acidente",
+ "title": "Auxílio-Acidente: seu direito ao amparo pós-acidente · Stabile Advogados",
+ "desc": "Sofreu um acidente e ficou com sequela? Você pode receber o auxílio-acidente do INSS e continuar trabalhando. Veja se tem direito pelo WhatsApp.",
+ "selo": "Atendimento pelo WhatsApp em todo o Brasil",
+ "h1": "Receba do INSS <em>e continue trabalhando</em>",
+ "sub": "Sofreu um acidente e ficou com alguma sequela? Você pode receber o auxílio-acidente do INSS <strong>e continuar trabalhando</strong>. Vale para acidente de qualquer tipo: no trânsito, em casa, no esporte ou no trabalho.",
+ "botao": "Desejo falar com um especialista",
+ "atencao_h2": "Muita gente tem direito <em>e não sabe</em>",
+ "atencao_p": "O auxílio-acidente é um benefício do INSS de caráter indenizatório, para quem sofreu um acidente e ficou com sequela que diminui a capacidade de trabalho. Muitas pessoas acham que precisa ser acidente de trabalho, mas pode ser um acidente de qualquer natureza.",
+ "cards_tag": "Quem tem direito",
+ "cards_h2": "Quem pode <em>pedir</em>",
+ "cards_lead": "É preciso ser segurado do INSS, ter sofrido um acidente de qualquer natureza e ter ficado com sequela permanente que diminua a capacidade para o trabalho. Não é exigido tempo mínimo de contribuição.",
+ "fatos_tag": "Como funciona o benefício",
+ "fatos_h2": "Você recebe <em>e continua trabalhando</em>",
+ "check_tag": "Quando buscar o auxílio-acidente",
+ "check_h2": "Os pontos que o <em>INSS analisa</em>",
+ "check_lead": "Se tiver dúvida em algum deles, tudo bem: é exatamente isso que a equipe verifica com você.",
+ "foto": "escritorio-recepcao.jpg",
+ "negado_h2": "Recebeu auxílio-doença e <em>voltou com sequela?</em>",
+ "negado_p": "Esse é um dos casos mais comuns. O auxílio-acidente começa no dia seguinte ao fim do auxílio-doença. Se você não recebeu auxílio-doença, ele conta a partir da data do acidente.",
+ "fecho_h2": "Seu acidente pode virar <em>um direito</em>",
+ "fecho_p": "Os advogados do escritório analisam a sua situação e acompanham você em todas as etapas do processo, do pedido no INSS à decisão.",
+ "hero_checks": [
+  "Pode receber junto com o salário",
+  "Não precisa ser acidente de trabalho",
+  "Acidentes antigos também podem ser analisados"
+ ],
+ "motivos": [
+  "Voltou ao trabalho com dor ou limitação",
+  "Perdeu força ou movimento",
+  "Teve que mudar de função",
+  "O INSS nunca falou desse benefício"
+ ],
+ "marquee": [
+  "Acidente de trânsito",
+  "Acidente de moto",
+  "Queda em casa",
+  "Acidente no esporte",
+  "Acidente de trabalho",
+  "Fratura com sequela",
+  "Perda de movimento"
+ ],
+ "quiz": [
+  {
+   "chave": "Carteira",
+   "titulo": "Quando sofreu o acidente, você trabalhava de carteira assinada?",
+   "dica": "Toque na opção. Não precisa digitar nada.",
+   "opcoes": [
+    {
+     "emoji": "💼",
+     "texto": "Sim, tinha carteira assinada"
+    },
+    {
+     "emoji": "🙅",
+     "texto": "Não tinha carteira assinada"
+    },
+    {
+     "emoji": "⏳",
+     "texto": "Estava desempregado(a)"
+    }
+   ]
+  },
+  {
+   "chave": "Sequela",
+   "titulo": "O acidente deixou alguma sequela?",
+   "dica": "Algo que atrapalha ou diminui o seu trabalho.",
+   "opcoes": [
+    {
+     "emoji": "🩹",
+     "texto": "Sim, ficou sequela"
+    },
+    {
+     "emoji": "🤔",
+     "texto": "Acho que sim"
+    },
+    {
+     "emoji": "❔",
+     "texto": "Não sei dizer"
+    }
+   ]
+  },
+  {
+   "chave": "Quando",
+   "titulo": "Quando foi o acidente?",
+   "dica": "Uma ideia aproximada já ajuda.",
+   "opcoes": [
+    {
+     "emoji": "📅",
+     "texto": "Menos de 5 anos"
+    },
+    {
+     "emoji": "🗓️",
+     "texto": "Mais de 5 anos"
+    },
+    {
+     "emoji": "❔",
+     "texto": "Não lembro"
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "icone": "carteira",
+   "titulo": "Empregado com carteira",
+   "texto": "Trabalhador urbano ou rural com carteira assinada na data do acidente."
+  },
+  {
+   "icone": "avulso",
+   "titulo": "Trabalhador avulso",
+   "texto": "Quem presta serviço a várias empresas por meio de sindicato ou órgão gestor."
+  },
+  {
+   "icone": "rural",
+   "titulo": "Segurado especial",
+   "texto": "Trabalhador rural que produz em regime de economia familiar."
+  }
+ ],
+ "fatos": [
+  {
+   "destaque": "50%",
+   "texto": "do salário de benefício. Por ser indenização, pode ser menor que um salário mínimo"
+  },
+  {
+   "destaque": "Junto",
+   "texto": "com o salário: quem recebe pode continuar trabalhando normalmente"
+  },
+  {
+   "destaque": "Até",
+   "texto": "a aposentadoria. Depois de concedido, só é cortado ao se aposentar"
+  }
+ ],
+ "check": [
+  {
+   "titulo": "Você era segurado do INSS",
+   "texto": "Com carteira assinada, avulso ou trabalhador rural na data do acidente."
+  },
+  {
+   "titulo": "Sofreu um acidente",
+   "texto": "De qualquer tipo: trânsito, em casa, esporte ou trabalho."
+  },
+  {
+   "titulo": "Ficou com sequela",
+   "texto": "Permanente, que diminui a capacidade para o trabalho que fazia."
+  },
+  {
+   "titulo": "Laudos e exames",
+   "texto": "Que mostrem o acidente, o tratamento e a sequela."
+  }
+ ],
+ "faq": [
+  {
+   "pergunta": "O que é o auxílio-acidente?",
+   "resposta": "É um benefício que o segurado do INSS tem direito quando fica com alguma sequela de um acidente de qualquer natureza. Ele é pago como indenização, por isso nada impede que a pessoa continue trabalhando enquanto recebe."
+  },
+  {
+   "pergunta": "Quem tem direito?",
+   "resposta": "Quem, ao mesmo tempo: é segurado do INSS (empregado urbano ou rural com carteira assinada, trabalhador avulso ou segurado especial rural), sofreu um acidente de qualquer natureza e ficou com sequela permanente que diminui a capacidade para o trabalho. Não é preciso tempo mínimo de contribuição."
+  },
+  {
+   "pergunta": "Na data do acidente eu estava desempregado(a). Tenho direito?",
+   "resposta": "Depende de quanto tempo você estava sem emprego. Se fazia menos de 1 ano que estava desempregado(a), pode ter direito. Vale analisar o seu caso."
+  },
+  {
+   "pergunta": "Qual é o valor do benefício?",
+   "resposta": "50% do salário de benefício. Por exemplo: metade do valor que a pessoa recebeu de auxílio-doença."
+  },
+  {
+   "pergunta": "Quando o benefício começa?",
+   "resposta": "No dia seguinte ao fim do auxílio-doença. Se a pessoa não recebeu auxílio-doença, a partir da data do acidente."
+  },
+  {
+   "pergunta": "Até quando eu recebo?",
+   "resposta": "Depois de concedido, o auxílio-acidente só é cortado quando a pessoa se aposenta."
+  },
+  {
+   "pergunta": "Posso continuar trabalhando e recebendo?",
+   "resposta": "Sim. É uma indenização que o INSS paga a quem sofreu o acidente, então quem recebe pode continuar trabalhando."
+  },
+  {
+   "pergunta": "Meu acidente aconteceu há mais de 10 anos. Tenho direito?",
+   "resposta": "Pode ter. Mas os valores atrasados alcançam só os últimos 5 anos."
+  }
+ ],
+ "marcadorWA": "(LC)"
+}
