@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stabile Advogados · Links</title>
+<meta name="description" content="Stabile Advogados · Direito Previdenciário em Goiânia. Conheça o escritório.">
+<meta name="theme-color" content="#09090B">
+<meta property="og:title" content="Stabile Advogados">
+<meta property="og:description" content="Direito Previdenciário em Goiânia. Conheça a Stabile.">
+<meta property="og:image" content="https://stabilelaw.com.br/assets/img/og.jpg">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Cinzel:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09090B; --navy:#0F1A2C; --gold:#C9A46A; --gold-hi:#E8C08C; --amber:#C9955E;
+  --ink:#F7F4EE; --muted:#A4A8B2; --line:rgba(201,164,106,.22);
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden}
+
+/* fundo: foto do escritório esfumada + luz dourada que segue o dedo/mouse */
+.bg{position:fixed;inset:0;z-index:0;overflow:hidden}
+.bg img{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;object-position:50% 30%;
+  filter:blur(3px) saturate(.75) brightness(.38);transform:scale(1.08);animation:zoom 26s var(--ease) infinite alternate}
+@keyframes zoom{to{transform:scale(1.18) translateY(-2%)}}
+.bg::after{content:"";position:absolute;inset:0;
+  background:radial-gradient(120% 80% at 50% 0%,rgba(9,9,11,.35),rgba(9,9,11,.92) 70%),linear-gradient(180deg,rgba(9,9,11,.2),#09090B 92%)}
+.luz{position:fixed;z-index:1;width:520px;height:520px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(201,164,106,.16),transparent 62%);transform:translate(-50%,-50%);left:50%;top:30%;
+  transition:left .6s var(--ease),top .6s var(--ease)}
+canvas#pó{position:fixed;inset:0;z-index:1;pointer-events:none}
+
+/* preloader: o símbolo se desenha */
+#pre{position:fixed;inset:0;z-index:50;background:var(--bg);display:grid;place-items:center;transition:opacity .7s var(--ease),visibility .7s}
+#pre.sai{opacity:0;visibility:hidden}
+#pre svg{width:84px;height:auto;overflow:visible}
+#pre path{fill:transparent;stroke:var(--gold);stroke-width:7;stroke-dasharray:100;stroke-dashoffset:100;
+  animation:traço 1.3s var(--ease) forwards, enche .5s 1.15s forwards}
+#pre path:nth-child(2){animation-delay:.12s,1.2s}#pre path:nth-child(3){animation-delay:.24s,1.25s}
+#pre path:nth-child(4){animation-delay:.36s,1.3s}#pre path:nth-child(5){animation-delay:.48s,1.35s}#pre path:nth-child(6){animation-delay:.6s,1.4s}
+@keyframes traço{to{stroke-dashoffset:0}}
+@keyframes enche{to{fill:var(--gold);stroke-width:0}}
+
+main{position:relative;z-index:2;width:min(480px,100%);margin:0 auto;padding:clamp(48px,9vh,84px) 22px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+
+/* topo */
+.selo{position:relative;width:118px;height:118px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 35%,#1d1d22,#0b0b0e 70%);box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(0,0,0,.6)}
+.selo::before{content:"";position:absolute;inset:-7px;border-radius:50%;
+  background:conic-gradient(from 0deg,transparent 0 70%,var(--gold) 82%,transparent 94%);
+  -webkit-mask:radial-gradient(circle,transparent 61px,#000 62px);mask:radial-gradient(circle,transparent 61px,#000 62px);
+  animation:gira 5s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.selo img{width:52px}
+.nome{margin-top:22px;font-family:Cinzel,Georgia,serif;font-weight:600;font-size:clamp(28px,7.6vw,36px);letter-spacing:.16em;
+  background:linear-gradient(100deg,#b88d55 0%,var(--gold-hi) 35%,#fff3dc 50%,var(--gold-hi) 65%,#b88d55 100%);background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:brilho 6s ease-in-out infinite}
+@keyframes brilho{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+.sub{display:flex;align-items:center;gap:12px;margin-top:6px;font-family:Cinzel,serif;font-size:12px;letter-spacing:.42em;color:var(--gold)}
+.sub::before,.sub::after{content:"";width:34px;height:1px;background:var(--gold);opacity:.7}
+.frase{margin-top:18px;font-family:"EB Garamond",Georgia,serif;font-style:italic;font-size:20px;line-height:1.35;color:#e9e3d8;max-width:340px}
+.frase em{color:var(--gold-hi)}
+.tags{margin-top:14px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.tags span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:5px 10px;background:rgba(15,26,44,.35);backdrop-filter:blur(6px)}
+
+/* cartões de link */
+.links{width:100%;margin-top:30px;display:flex;flex-direction:column;gap:14px}
+.card{--mx:50%;--my:50%;position:relative;display:flex;align-items:center;gap:14px;width:100%;padding:16px 18px;text-align:left;
+  border-radius:18px;text-decoration:none;color:var(--ink);overflow:hidden;isolation:isolate;cursor:pointer;
+  background:linear-gradient(135deg,rgba(23,30,46,.78),rgba(12,14,20,.82));border:1px solid var(--line);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  box-shadow:0 10px 30px rgba(0,0,0,.35);transform:perspective(700px) rotateX(var(--rx,0)) rotateY(var(--ry,0));
+  transition:transform .35s var(--ease),border-color .35s,box-shadow .35s;opacity:0;translate:0 26px}
+.card.vis{opacity:1;translate:0 0;transition:transform .35s var(--ease),border-color .35s,box-shadow .35s,opacity .8s var(--ease),translate .8s var(--ease)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s;
+  background:radial-gradient(260px circle at var(--mx) var(--my),rgba(232,192,140,.22),transparent 60%)}
+.card::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;z-index:-1;
+  background:linear-gradient(100deg,transparent,rgba(255,240,215,.14),transparent);transform:skewX(-18deg);animation:reflexo 5.5s ease-in-out infinite}
+.card:nth-child(2)::after{animation-delay:1.4s}.card:nth-child(3)::after{animation-delay:2.8s}
+@keyframes reflexo{0%,65%{left:-60%}100%{left:130%}}
+.card:hover,.card:focus-visible{border-color:rgba(232,192,140,.6);box-shadow:0 16px 44px rgba(0,0,0,.5),0 0 0 1px rgba(232,192,140,.25),0 0 40px rgba(201,164,106,.15);outline:none}
+.card:hover::before,.card:focus-visible::before{opacity:1}
+.card:active{transform:scale(.98)}
+.ico{flex:0 0 48px;height:48px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(145deg,rgba(201,164,106,.22),rgba(201,164,106,.05));border:1px solid var(--line)}
+.ico svg{width:24px;height:24px;stroke:var(--gold-hi);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.txt{flex:1;min-width:0}
+.txt b{display:block;font-family:"EB Garamond",Georgia,serif;font-weight:600;font-size:21px;line-height:1.15;letter-spacing:.005em}
+.txt small{display:block;margin-top:3px;font-size:13px;color:var(--muted);line-height:1.35}
+.seta{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:transform .35s var(--ease),background .35s}
+.seta svg{width:14px;height:14px;stroke:var(--gold-hi);fill:none;stroke-width:2}
+.card:hover .seta{transform:translateX(4px);background:rgba(201,164,106,.15)}
+
+.card.principal{background:linear-gradient(135deg,rgba(201,164,106,.24),rgba(154,98,54,.16) 45%,rgba(12,14,20,.85));border-color:rgba(232,192,140,.45)}
+.card.principal .ico{background:linear-gradient(145deg,var(--gold-hi),#a9773f);border:0}
+.card.principal .ico svg{stroke:#1a130b}
+
+.card.breve{cursor:default}
+.card.breve .txt b{color:#d9d3c8}
+.badge{position:absolute;top:10px;right:12px;font-family:Cinzel,serif;font-size:8.5px;font-weight:600;letter-spacing:.18em;color:#1a130b;
+  background:linear-gradient(100deg,#b88d55,var(--gold-hi),#b88d55);background-size:200% 100%;animation:brilho 3.5s ease-in-out infinite;
+  padding:4px 8px;border-radius:99px;white-space:nowrap}
+.card.breve .txt{padding-right:64px}
+.card.breve .txt small{padding-right:0}
+.card.balança{animation:balança .45s}
+@keyframes balança{20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+
+/* aviso "em breve" */
+.toast{position:fixed;left:50%;bottom:28px;z-index:40;transform:translate(-50%,30px);opacity:0;pointer-events:none;
+  background:rgba(15,26,44,.92);border:1px solid rgba(232,192,140,.45);color:var(--ink);backdrop-filter:blur(10px);
+  padding:12px 18px;border-radius:14px;font-size:14px;box-shadow:0 14px 40px rgba(0,0,0,.5);transition:all .45s var(--ease);width:max-content;max-width:90vw;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.toast b{color:var(--gold-hi);font-weight:600}
+
+footer{margin-top:34px;font-size:11.5px;line-height:1.7;color:#7f8490;letter-spacing:.02em}
+footer .marca{display:block;margin:0 auto 12px;width:150px;opacity:.85}
+footer a{color:inherit}
+
+.surge{opacity:0;translate:0 14px;transition:opacity .9s var(--ease),translate .9s var(--ease)}
+.surge.vis{opacity:1;translate:0 0}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .card,.surge{opacity:1;translate:0 0}
+}
+</style>
+</head>
+<body>
+
+<div id="pre" aria-hidden="true">
+  <svg viewBox="0 0 1052 1340"><path pathLength="100" d="M22 315 L140 237 L140 1045 L22 967 Z"/><path pathLength="100" d="M140 636 L356 636 L356 684 L140 684 Z"/><path pathLength="100" d="M235 470 L825 859.4 L825 993 L235 603.6 Z"/><path pathLength="100" d="M467 20 L582 95.9 L582 438 L940 674.3 C990 707.3 1030 770 1030 860 C1030 925 1015 971 975 995 L640 1198 C790 1110 940 1010 940 905 C940 840 905 821 850 785 L467 532 Z"/><path pathLength="100" d="M467 830 L582 905.9 L582 1244 L467 1320 Z"/><path pathLength="100" d="M622 262 L775 217 L975 349 L975 518 L650 303.5 Z"/></svg>
+</div>
+
+<div class="bg" aria-hidden="true"><img src="../assets/img/henrique-capa-sala-m.jpg" alt=""></div>
+<div class="luz" aria-hidden="true"></div>
+<canvas id="pó" aria-hidden="true"></canvas>
+
+<main>
+  <div class="selo surge"><img src="../assets/img/mark-logo-dourado.svg" alt="Stabile Advogados"></div>
+  <h1 class="nome surge">STABILE</h1>
+  <div class="sub surge">ADVOGADOS</div>
+  <p class="frase surge">Justiça não se improvisa. <em>Seu direito no INSS</em>, com quem entende do assunto.</p>
+  <div class="tags surge"><span>Direito Previdenciário</span><span>Goiânia · GO</span><span>Presencial e online</span></div>
+
+  <nav class="links" aria-label="Links">
+    <a class="card principal" href="https://stabilelaw.com.br/?utm_source=bio&utm_medium=social&utm_campaign=link-na-bio">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/></svg></span>
+      <span class="txt"><b>Site oficial</b><small>Conheça a Stabile Advogados</small></span>
+      <span class="seta"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <div class="card breve" role="button" tabindex="0" data-nome="BPC/LOAS">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>
+      <span class="txt"><b>BPC/LOAS</b><small>Benefício para idosos e pessoas com deficiência</small></span>
+      <span class="badge">EM BREVE</span>
+    </div>
+    <div class="card breve" role="button" tabindex="0" data-nome="Auxílio-Acidente">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 4 6.5V12c0 4.6 3.4 8 8 9 4.6-1 8-4.4 8-9V6.5z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <span class="txt"><b>Auxílio-Acidente</b><small>Indenização mensal após um acidente</small></span>
+      <span class="badge">EM BREVE</span>
+    </div>
+  </nav>
+
+  <footer class="surge">
+    <img class="marca" src="../assets/img/logo-dourado.svg" alt="">
+    Dr. Henrique Stabile · OAB/GO 34.362<br>
+    CNPJ 46.696.645/0001-01<br>
+    <a href="https://stabilelaw.com.br">stabilelaw.com.br</a>
+  </footer>
+</main>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // preloader → entrada em cascata
+  const entra = () => {
+    document.getElementById('pre').classList.add('sai');
+    document.querySelectorAll('.surge').forEach((el, i) => setTimeout(() => el.classList.add('vis'), 120 + i * 110));
+    document.querySelectorAll('.card').forEach((el, i) => setTimeout(() => el.classList.add('vis'), 520 + i * 140));
+  };
+  const minimo = reduz ? 0 : 1700;
+  const t0 = performance.now();
+  addEventListener('load', () => setTimeout(entra, Math.max(0, minimo - (performance.now() - t0))));
+  setTimeout(entra, 3500); // garantia
+
+  // luz que segue o mouse/dedo
+  const luz = document.querySelector('.luz');
+  const move = (x, y) => { luz.style.left = x + 'px'; luz.style.top = y + 'px'; };
+  addEventListener('pointermove', e => move(e.clientX, e.clientY), { passive: true });
+
+  // cartões: brilho no ponto + inclinação 3D
+  document.querySelectorAll('.card').forEach(c => {
+    c.addEventListener('pointermove', e => {
+      const r = c.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+      c.style.setProperty('--mx', px * 100 + '%'); c.style.setProperty('--my', py * 100 + '%');
+      if (!reduz && e.pointerType === 'mouse') { c.style.setProperty('--ry', (px - .5) * 8 + 'deg'); c.style.setProperty('--rx', (.5 - py) * 8 + 'deg'); }
+    });
+    c.addEventListener('pointerleave', () => { c.style.setProperty('--rx', 0); c.style.setProperty('--ry', 0); });
+  });
+
+  // "em breve"
+  const toast = document.querySelector('.toast'); let tt;
+  const avisa = c => {
+    c.classList.remove('balança'); void c.offsetWidth; c.classList.add('balança');
+    if (navigator.vibrate) navigator.vibrate(18);
+    toast.innerHTML = 'A página de <b>' + c.dataset.nome + '</b> chega em breve.';
+    toast.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('on'), 2600);
+  };
+  document.querySelectorAll('.card.breve').forEach(c => {
+    c.addEventListener('click', () => avisa(c));
+    c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); avisa(c); } });
+  });
+
+  // pó dourado flutuando
+  if (reduz) return;
+  const cv = document.getElementById('pó'), cx = cv.getContext('2d');
+  let W, H, ps = [];
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  const tam = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+  tam(); addEventListener('resize', tam);
+  const N = Math.round(Math.min(46, W / 12));
+  for (let i = 0; i < N; i++) ps.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.6 + .4, v: Math.random() * .25 + .08, f: Math.random() * 6.28, a: Math.random() * .5 + .2 });
+  const loop = t => {
+    cx.clearRect(0, 0, W, H);
+    for (const p of ps) {
+      p.y -= p.v; p.x += Math.sin(t / 1800 + p.f) * .18;
+      if (p.y < -10) { p.y = H + 10; p.x = Math.random() * W; }
+      const tw = .55 + .45 * Math.sin(t / 700 + p.f);
+      cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 6.283);
+      cx.fillStyle = `rgba(232,192,140,${p.a * tw})`; cx.shadowColor = 'rgba(232,192,140,.8)'; cx.shadowBlur = 6; cx.fill();
+    }
+    requestAnimationFrame(loop);
+  };
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
