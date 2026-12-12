@@ -99,7 +99,7 @@
 </div></section>
 <section class="requisitos"><div class="wrap dupla">
   <div><div class="cab rv"><p class="tag">${rico(c.check_tag)}</p><h2>${rico(c.check_h2)}</h2><p class="lead">${rico(c.check_lead)}</p></div><ul class="check">${check}</ul></div>
-  <figure class="foto rv"><img src="${esc(imagem(base, c.foto || 'escritorio-sala-reuniao.jpg'))}" alt="Escritório da Stabile Advogados em Goiânia" loading="lazy"><figcaption><b>Escritório no Jardim Goiás, Goiânia.</b> Atendimento presencial ou 100% pelo WhatsApp.</figcaption></figure>
+  <figure class="foto rv"><img src="${esc(imagem(base, 'henrique-atendendo.jpg'))}" alt="Escritório da Stabile Advogados em Goiânia" loading="lazy"><figcaption><b>Dr. Henrique Stabile · OAB/GO 34.362.</b> Atendimento presencial ou 100% pelo WhatsApp.</figcaption></figure>
 </div></section>
 <section class="negado"><div class="wrap"><div class="alerta rv"><div class="big">${IC.doc}</div><div>
   <h2>${rico(c.negado_h2)}</h2><p class="lead">${rico(c.negado_p)}</p><ul class="motivos">${motivos}</ul>
@@ -126,8 +126,7 @@
     <blockquote class="dep"><div class="est">★★★★★</div><p>Sou extremamente grato pela dedicação, atenção e profissionalismo durante todo o processo. Obrigado pela forma humana e respeitosa com que fui tratado.</p><cite>Jhonatan Rangel<small>depoimento ao escritório</small></cite></blockquote>
     <blockquote class="dep"><div class="est">★★★★★</div><p>Prestação de serviço de alta qualidade. Super indico!</p><cite>Maria Caroline Roque<small>avaliação no Google</small></cite></blockquote>
   </div>
-  <div class="escritorio rv"><img src="${base}assets/img/escritorio-sala-reuniao.jpg" alt="Sala de reuniões do escritório" loading="lazy">
-    <div><h3>Stabile Advogados</h3><p>Rua 14, Ed. Flamboyant Park Business, salas 2602 a 2607, Jardim Goiás, Goiânia (GO). <b>Segunda a sexta, das 9h às 18h.</b></p></div></div>
+<!--OCULTO:2-->
 </div></section>
 <section class="duvidas"><div class="wrap"><div class="cab centro rv"><p class="tag">Dúvidas frequentes</p><h2>Perguntas que <em>sempre chegam</em></h2></div><div class="faq rv">${faq}</div></div></section>
 <section class="fecho"><div class="wrap">
@@ -138,7 +137,8 @@
 </main>
 <footer class="rodape"><div class="wrap">
   <img src="${base}assets/img/logo-dourado.svg" alt="Stabile Advogados" width="159" height="60" loading="lazy">
-  <p>© <span id="ano">2026</span> Stabile Advogados · Henrique Stabile · OAB/GO 34.362 · Rua 14, Ed. Flamboyant Park Business, salas 2602 a 2607, Jardim Goiás, Goiânia (GO) · (62) 3010-0113</p>
+  <p>© <span id="ano">2026</span> Stabile Advogados · Henrique Stabile · OAB/GO 34.362<!--OCULTO:3-->
+ · (62) 3010-0113</p>
   <p class="legal">Este site tem caráter meramente informativo, em conformidade com o Provimento 205/2021 do Conselho Federal da OAB. Não constitui oferta de serviços nem promessa de resultado. Cada caso depende de análise individual.</p>
 </div></footer>
 <div class="barra-fixa"><a href="#quiz" data-quiz class="btn btn-ouro">Ver se tenho direito</a><a href="#" data-wa class="btn btn-wa">${WA_SVG} WhatsApp</a></div>

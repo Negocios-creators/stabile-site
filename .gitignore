@@ -2,3 +2,4 @@ sql/
 _*.py
 __pycache__/
 *.bak
+_oculto/
